@@ -12,7 +12,7 @@ cmake_minimum_required(VERSION 3.20...4.3)
 # Configuration in case this is a standalone project....
 if(NOT PROJECT_NAME)
     project(xchange-examples
-        VERSION 1.3.0
+        VERSION 1.3.1
         DESCRIPTION "xchange example programs"
         HOMEPAGE_URL "https://sigmyne.github.io/xchange/"
         LANGUAGES C
