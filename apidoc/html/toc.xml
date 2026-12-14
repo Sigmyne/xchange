@@ -251,6 +251,7 @@
           <topic label="THREAD_SAFE" href="xmutex_8h.html#acb0b22a01885ebdb9ac572343bbc4dab"/>
           <topic label="xmut_destroy" href="xmutex_8h.html#a39f2eb090fc7f3bd126fdf9b86f20a43"/>
           <topic label="xmut_init" href="xmutex_8h.html#abba08da74db5ad10827a30372d739622"/>
+          <topic label="XMUT_INITIALIZER" href="xmutex_8h.html#af0a6d97adc788a2cde9bdd3a742c9e3b"/>
           <topic label="xmut_lock" href="xmutex_8h.html#a41705a41d3bc6dbe2206350ac8cfbe59"/>
           <topic label="xmut_unlock" href="xmutex_8h.html#a99acab377e324320e23681c165e50ae0"/>
           <topic label="xmut_type" href="xmutex_8h.html#a2e4ef423d17fc8c235e655cdd083b4dc"/>

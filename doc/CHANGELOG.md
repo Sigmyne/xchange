@@ -7,6 +7,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [1.3.1-rc1] - 2026-12-14
+
+Upcoming bug fix release, expected around 1 January 2027.
+
+### Fixed
+
+ - #38: Thread-safe one-time mutex initialization (in a portable way).
+ 
+### Changed
+
+ - Tweaked portable mutex priority order -- POSIX or MSC mutexes take priority over C11 mutexes.
+
+ - #39: Fixed memleak in `ParseField()` when the parsing of field name fails. (thanks to jokeez)
+ 
+
 ## [1.3.0] - 2026-08-27
 
 Feature release, possibly around 1 September 2026.
