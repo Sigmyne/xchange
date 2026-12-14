@@ -1283,7 +1283,7 @@ void xClearStruct(XStructure *s) {
  * @return                  X_SUCCESS (0) if successful or else X_SIZE_INVALID if the ndim argument is NULL, or if it is greater than zero but
  *                          the sizes argument is NULL (errno set to EINVAL in both cases)
  *
- * @see xReduceStruct()
+ * @sa xReduceStruct()
  */
 int xReduceDims(int *ndim, int *sizes) {
   static const char *fn = "xReduceDims";
