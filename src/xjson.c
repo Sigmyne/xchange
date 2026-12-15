@@ -192,13 +192,13 @@ char *xjsonToString(const XStructure *s) {
  * in front of every line. Conversion errors are reported to stderr or the alternate stream set by
  * xjsonSetErrorStream().
  *
- * @param indent  Number of white spaces to insert in front of each line.
+ * @param nIndent  Number of white spaces to insert in front of each line.
  * @param f       Pointer to field
  * @return        String JSON representation, or NULL if there was an error (errno set to EINVAL).
  *
  * @sa xjsonFieldToString()
  */
-char *xjsonFieldToIndentedString(int indent, const XField *f) {
+char *xjsonFieldToIndentedString(int nIndent, const XField *f) {
   static const char *fn = "xjsonFieldToIndentedString";
 
   char *prefix, *str;
@@ -206,22 +206,22 @@ char *xjsonFieldToIndentedString(int indent, const XField *f) {
 
   if(!f) return xStringCopyOf(JSON_NULL);
   if(!xerr) xerr = stderr;
-  if(indent < 0) indent = 0;
+  if(nIndent < 0) nIndent = 0;
 
-  n = GetFieldStringSize(indent, f, FALSE);
+  n = GetFieldStringSize(nIndent, f, FALSE);
   if(n < 0) {
     Error("%s\n", xErrorDescription(n));
     errno = EINVAL;
     return NULL;
   }
 
-  prefix = malloc(indent + 1);
+  prefix = malloc(nIndent + 1);
   if(!prefix) {
     x_error(0, errno, fn, "alloc error (%ld) bytes", (n + 1));
     return NULL;
   }
-  if(indent > 0) memset(prefix, ' ', indent);
-  prefix[indent] = '\0';
+  if(nIndent > 0) memset(prefix, ' ', nIndent);
+  prefix[nIndent] = '\0';
 
   str = (char *) malloc(n + 1);  // + '\0'
   if(!str) {
