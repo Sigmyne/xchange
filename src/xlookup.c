@@ -456,7 +456,7 @@ XLookupTable *xCreateLookup(const XStructure *s, XBoolean recursive) {
 XField *xLookupField(const XLookupTable *tab, const char *id) {
   static const char *fn = "xLookupField";
 
-  XLookupEntry *e;
+  const XLookupEntry *e;
   // cppcheck-suppress constVariablePointer
   XLookupPrivate *p;
 
